@@ -1,0 +1,11 @@
+category,product,avg_after_hikes_pct,avg_after_cuts_pct,hikes_minus_cuts_pp,tracking_rank_in_category
+lending,prime,100.0,100.0,0.0,1
+lending,mortgage_1y,76.0,52.0,25.0,2
+lending,mortgage_3y,75.0,19.0,56.0,3
+lending,mortgage_5y,52.0,22.0,30.0,4
+deposit,gic_1y,69.0,48.0,21.0,1
+deposit,gic_5y,70.0,39.0,31.0,2
+deposit,gic_3y,47.0,52.0,-5.0,3
+deposit,personal_deposit_5y,41.0,15.0,26.0,4
+deposit,savings_daily_100k,0.0,2.0,-2.0,5
+deposit,savings_non_chequable,0.0,2.0,-2.0,5

@@ -1,0 +1,11 @@
+category,product,2010 hikes,2015 cuts,2017-18 hikes,2020 cuts,2022-23 hikes,2024-25 cuts
+lending,mortgage_1y,-47.0,50.0,40.0,30.0,112.0,73.0
+lending,mortgage_3y,-60.0,10.0,72.0,3.0,77.0,34.0
+lending,mortgage_5y,-107.0,30.0,56.0,17.0,47.0,27.0
+lending,prime,100.0,60.0,100.0,100.0,100.0,100.0
+deposit,gic_1y,0.0,114.0,46.0,40.0,91.0,56.0
+deposit,gic_3y,0.0,20.0,38.0,53.0,56.0,51.0
+deposit,gic_5y,0.0,100.0,86.0,33.0,53.0,44.0
+deposit,personal_deposit_5y,-40.0,40.0,40.0,0.0,41.0,29.0
+deposit,savings_daily_100k,7.0,20.0,0.0,3.0,0.0,0.0
+deposit,savings_non_chequable,0.0,-8.0,0.0,3.0,0.0,0.0
