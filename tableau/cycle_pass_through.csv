@@ -1,0 +1,61 @@
+cycle_id,direction,first_move,window_end,policy_change_bps,category,product,product_change_bps,pass_through_pct,cycle,product_name
+1,Hike,2010-06-01,2010-12-08,75.0,lending,prime,75.0,100.0,2010 hikes,Prime rate
+1,Hike,2010-06-01,2010-12-08,75.0,lending,mortgage_1y,-35.0,-47.0,2010 hikes,1-year mortgage
+1,Hike,2010-06-01,2010-12-08,75.0,lending,mortgage_3y,-45.0,-60.0,2010 hikes,3-year mortgage
+1,Hike,2010-06-01,2010-12-08,75.0,lending,mortgage_5y,-80.0,-107.0,2010 hikes,5-year mortgage
+1,Hike,2010-06-01,2010-12-08,75.0,deposit,gic_1y,0.0,0.0,2010 hikes,1-year GIC
+1,Hike,2010-06-01,2010-12-08,75.0,deposit,gic_3y,0.0,0.0,2010 hikes,3-year GIC
+1,Hike,2010-06-01,2010-12-08,75.0,deposit,gic_5y,0.0,0.0,2010 hikes,5-year GIC
+1,Hike,2010-06-01,2010-12-08,75.0,deposit,personal_deposit_5y,-30.0,-40.0,2010 hikes,5-year personal deposit
+1,Hike,2010-06-01,2010-12-08,75.0,deposit,savings_daily_100k,5.0,7.0,2010 hikes,Savings account ($100k+)
+1,Hike,2010-06-01,2010-12-08,75.0,deposit,savings_non_chequable,0.0,0.0,2010 hikes,Non-chequable savings
+2,Cut,2015-01-21,2015-10-14,-50.0,lending,prime,-30.0,60.0,2015 cuts,Prime rate
+2,Cut,2015-01-21,2015-10-14,-50.0,lending,mortgage_1y,-25.0,50.0,2015 cuts,1-year mortgage
+2,Cut,2015-01-21,2015-10-14,-50.0,lending,mortgage_3y,-5.0,10.0,2015 cuts,3-year mortgage
+2,Cut,2015-01-21,2015-10-14,-50.0,lending,mortgage_5y,-15.0,30.0,2015 cuts,5-year mortgage
+2,Cut,2015-01-21,2015-10-14,-50.0,deposit,gic_1y,-57.0,114.0,2015 cuts,1-year GIC
+2,Cut,2015-01-21,2015-10-14,-50.0,deposit,gic_3y,-10.0,20.0,2015 cuts,3-year GIC
+2,Cut,2015-01-21,2015-10-14,-50.0,deposit,gic_5y,-50.0,100.0,2015 cuts,5-year GIC
+2,Cut,2015-01-21,2015-10-14,-50.0,deposit,personal_deposit_5y,-20.0,40.0,2015 cuts,5-year personal deposit
+2,Cut,2015-01-21,2015-10-14,-50.0,deposit,savings_daily_100k,-10.0,20.0,2015 cuts,Savings account ($100k+)
+2,Cut,2015-01-21,2015-10-14,-50.0,deposit,savings_non_chequable,4.0,-8.0,2015 cuts,Non-chequable savings
+3,Hike,2017-07-12,2019-01-23,125.0,lending,prime,125.0,100.0,2017-18 hikes,Prime rate
+3,Hike,2017-07-12,2019-01-23,125.0,lending,mortgage_1y,50.0,40.0,2017-18 hikes,1-year mortgage
+3,Hike,2017-07-12,2019-01-23,125.0,lending,mortgage_3y,90.0,72.0,2017-18 hikes,3-year mortgage
+3,Hike,2017-07-12,2019-01-23,125.0,lending,mortgage_5y,70.0,56.0,2017-18 hikes,5-year mortgage
+3,Hike,2017-07-12,2019-01-23,125.0,deposit,gic_1y,57.0,46.0,2017-18 hikes,1-year GIC
+3,Hike,2017-07-12,2019-01-23,125.0,deposit,gic_3y,47.0,38.0,2017-18 hikes,3-year GIC
+3,Hike,2017-07-12,2019-01-23,125.0,deposit,gic_5y,107.0,86.0,2017-18 hikes,5-year GIC
+3,Hike,2017-07-12,2019-01-23,125.0,deposit,personal_deposit_5y,50.0,40.0,2017-18 hikes,5-year personal deposit
+3,Hike,2017-07-12,2019-01-23,125.0,deposit,savings_daily_100k,0.0,0.0,2017-18 hikes,Savings account ($100k+)
+3,Hike,2017-07-12,2019-01-23,125.0,deposit,savings_non_chequable,0.0,0.0,2017-18 hikes,Non-chequable savings
+4,Cut,2020-03-04,2020-06-26,-150.0,lending,prime,-150.0,100.0,2020 cuts,Prime rate
+4,Cut,2020-03-04,2020-06-26,-150.0,lending,mortgage_1y,-45.0,30.0,2020 cuts,1-year mortgage
+4,Cut,2020-03-04,2020-06-26,-150.0,lending,mortgage_3y,-5.0,3.0,2020 cuts,3-year mortgage
+4,Cut,2020-03-04,2020-06-26,-150.0,lending,mortgage_5y,-25.0,17.0,2020 cuts,5-year mortgage
+4,Cut,2020-03-04,2020-06-26,-150.0,deposit,gic_1y,-60.0,40.0,2020 cuts,1-year GIC
+4,Cut,2020-03-04,2020-06-26,-150.0,deposit,gic_3y,-80.0,53.0,2020 cuts,3-year GIC
+4,Cut,2020-03-04,2020-06-26,-150.0,deposit,gic_5y,-50.0,33.0,2020 cuts,5-year GIC
+4,Cut,2020-03-04,2020-06-26,-150.0,deposit,personal_deposit_5y,0.0,0.0,2020 cuts,5-year personal deposit
+4,Cut,2020-03-04,2020-06-26,-150.0,deposit,savings_daily_100k,-4.0,3.0,2020 cuts,Savings account ($100k+)
+4,Cut,2020-03-04,2020-06-26,-150.0,deposit,savings_non_chequable,-4.0,3.0,2020 cuts,Non-chequable savings
+5,Hike,2022-03-03,2023-10-12,475.0,lending,prime,475.0,100.0,2022-23 hikes,Prime rate
+5,Hike,2022-03-03,2023-10-12,475.0,lending,mortgage_1y,530.0,112.0,2022-23 hikes,1-year mortgage
+5,Hike,2022-03-03,2023-10-12,475.0,lending,mortgage_3y,365.0,77.0,2022-23 hikes,3-year mortgage
+5,Hike,2022-03-03,2023-10-12,475.0,lending,mortgage_5y,225.0,47.0,2022-23 hikes,5-year mortgage
+5,Hike,2022-03-03,2023-10-12,475.0,deposit,gic_1y,432.0,91.0,2022-23 hikes,1-year GIC
+5,Hike,2022-03-03,2023-10-12,475.0,deposit,gic_3y,267.0,56.0,2022-23 hikes,3-year GIC
+5,Hike,2022-03-03,2023-10-12,475.0,deposit,gic_5y,252.0,53.0,2022-23 hikes,5-year GIC
+5,Hike,2022-03-03,2023-10-12,475.0,deposit,personal_deposit_5y,195.0,41.0,2022-23 hikes,5-year personal deposit
+5,Hike,2022-03-03,2023-10-12,475.0,deposit,savings_daily_100k,0.0,0.0,2022-23 hikes,Savings account ($100k+)
+5,Hike,2022-03-03,2023-10-12,475.0,deposit,savings_non_chequable,0.0,0.0,2022-23 hikes,Non-chequable savings
+6,Cut,2024-06-06,2026-01-29,-275.0,lending,prime,-275.0,100.0,2024-25 cuts,Prime rate
+6,Cut,2024-06-06,2026-01-29,-275.0,lending,mortgage_1y,-200.0,73.0,2024-25 cuts,1-year mortgage
+6,Cut,2024-06-06,2026-01-29,-275.0,lending,mortgage_3y,-94.0,34.0,2024-25 cuts,3-year mortgage
+6,Cut,2024-06-06,2026-01-29,-275.0,lending,mortgage_5y,-75.0,27.0,2024-25 cuts,5-year mortgage
+6,Cut,2024-06-06,2026-01-29,-275.0,deposit,gic_1y,-155.0,56.0,2024-25 cuts,1-year GIC
+6,Cut,2024-06-06,2026-01-29,-275.0,deposit,gic_3y,-140.0,51.0,2024-25 cuts,3-year GIC
+6,Cut,2024-06-06,2026-01-29,-275.0,deposit,gic_5y,-120.0,44.0,2024-25 cuts,5-year GIC
+6,Cut,2024-06-06,2026-01-29,-275.0,deposit,personal_deposit_5y,-80.0,29.0,2024-25 cuts,5-year personal deposit
+6,Cut,2024-06-06,2026-01-29,-275.0,deposit,savings_daily_100k,0.0,0.0,2024-25 cuts,Savings account ($100k+)
+6,Cut,2024-06-06,2026-01-29,-275.0,deposit,savings_non_chequable,0.0,0.0,2024-25 cuts,Non-chequable savings
