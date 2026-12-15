@@ -4,6 +4,8 @@ A SQL project on official Bank of Canada data: when the Bank of Canada raises or
 
 ![Borrowers vs savers](results/borrowers_vs_savers.png)
 
+**Interactive Tableau dashboard:** [Canada Bank Rate Pass-Through on Tableau Public](https://public.tableau.com/app/profile/samaneh.kohandani/viz/CanadaBankRatePass-Through/DoCanadasbigbankspassBankofCanadaratechangesontoborrowersandsavers)
+
 ## Key findings
 Data from April 2009 to December 2026 (34 policy rate changes in 7 cycles; the 2026 hiking cycle is still under way and left out of the cycle comparisons).
 
@@ -63,7 +65,7 @@ Views built on top of the tables ([`sql/schema.sql`](sql/schema.sql)):
 | [`05_bank_spreads.sql`](sql/analysis/05_bank_spreads.sql) | How wide are the banks' spreads each year? | Weekly pivot, `LAG`, `RANK` |
 | [`06_posted_vs_actual.sql`](sql/analysis/06_posted_vs_actual.sql) | How far below the posted rate do borrowers pay? | Temporary table, `JOIN` on month |
 
-Results of every query are saved as CSV files in [`results/`](results/).
+Results of every query are saved as CSV files in [`results/`](results/). The two files behind the Tableau dashboard (weekly rates since 2009, and pass-through by cycle) are in [`tableau/`](tableau/).
 
 ## How to run
 ```bash
